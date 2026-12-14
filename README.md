@@ -17,9 +17,9 @@ I practise on authorized labs (PortSwigger Web Security Academy, TryHackMe) and 
 
 ## 🔧 Tools & Skills
 
-**Security:** Burp Suite · Nmap · Wireshark · Gobuster · Hydra
-**Languages & platforms:** Python · Linux · Windows
-**Focus:** Web app pentesting · API security · Vulnerability assessment · Security reporting
+- **Security:** Burp Suite · Nmap · Wireshark · Gobuster · Hydra
+- **Languages & platforms:** Python · Linux · Windows
+- **Focus:** Web app pentesting · API security · Vulnerability assessment · Security reporting
 
 ---
 
